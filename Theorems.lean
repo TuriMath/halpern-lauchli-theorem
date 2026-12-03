@@ -11,3 +11,5 @@ import Theorems.HalpernLauchli.Lemmas.BranchColour
 import Theorems.HalpernLauchli.Lemmas.Strong
 import Theorems.HalpernLauchli.Lemmas.Fusion
 import Theorems.HalpernLauchli.Lemmas.SDSucc
+import Theorems.HalpernLauchli.Lemmas.Assembly
+import Theorems.HalpernLauchli.Proof
