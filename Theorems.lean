@@ -6,3 +6,4 @@ import Theorems.HalpernLauchli.Equiv
 import Theorems.HalpernLauchli.Lemmas.Basic
 import Theorems.HalpernLauchli.Lemmas.Level
 import Theorems.HalpernLauchli.Lemmas.SDtoDS
+import Theorems.HalpernLauchli.Lemmas.DStoSS
