@@ -7,3 +7,4 @@ import Theorems.HalpernLauchli.Lemmas.Basic
 import Theorems.HalpernLauchli.Lemmas.Level
 import Theorems.HalpernLauchli.Lemmas.SDtoDS
 import Theorems.HalpernLauchli.Lemmas.DStoSS
+import Theorems.HalpernLauchli.Lemmas.BranchColour
