@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+b27544c7bfba652f71d62237fac402dfa5197f9dd31f2fb5b33a46f25f2faac9  Theorems/HalpernLauchli/A.lean
+ba67e9badb0060c532c9461fbd5c4f9510e03a4dec8baeb64f1a3af78d0d3e15  Theorems/HalpernLauchli/B.lean
+049b14b8f9703486d70c7404de47133af3887557d6001a74ced09b7a565e3016  Theorems/HalpernLauchli/Equiv.lean
