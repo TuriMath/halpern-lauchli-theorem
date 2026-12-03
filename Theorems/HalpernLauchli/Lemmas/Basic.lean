@@ -74,18 +74,25 @@ def IsLevelMatrix {d : ℕ} (T : Fin d → Set (List ℕ)) (X : Fin d → Set (L
 
 /-! ## SD, DS, SS -/
 
-/-- Definition 1, `SD_d`: somewhere dense. -/
+/-- Definition 1, `SD_d`: somewhere dense.
+
+**Amendment (Lemma 2).** We require `k` to exceed the heights of `x̄`. Unger leaves this implicit,
+but without it `SD_d` is trivial (`x̄ = (root,…,root)`, `k = 0`, `Xᵢ = {root}`: the only level-`0`
+tuple above `x̄` is `x̄`), and `SD_d ⇒ DS_d` would be unprovable. His Claim 1 uses `k > ht x`
+(he takes `x = tᵢ` and looks strictly above it). `DS` needs no change: for `k < ht xᵢ` (some `i`) density is
+vacuous, and the content is for `k ≥ max ht xᵢ`. -/
 def SD (d : ℕ) : Prop :=
   ∀ (r : ℕ) (T : Fin d → Set (List ℕ)), (∀ i, IsFSTree (T i)) →
     ∀ c : (Fin d → List ℕ) → Fin r,
-      ∃ x ∈ FullProd T, ∃ (k : ℕ) (X : Fin d → Set (List ℕ)), IsDense T x k X ∧ Mono c X
+      ∃ x ∈ FullProd T, ∃ k : ℕ, (∀ i, (x i).length < k) ∧
+        ∃ X : Fin d → Set (List ℕ), IsDense T x k X ∧ Mono c X
 
 /-- `SD_d` with a level matrix (Claim 2). -/
 def SDLev (d : ℕ) : Prop :=
   ∀ (r : ℕ) (T : Fin d → Set (List ℕ)), (∀ i, IsFSTree (T i)) →
     ∀ c : (Fin d → List ℕ) → Fin r,
-      ∃ x ∈ FullProd T, ∃ (k : ℕ) (X : Fin d → Set (List ℕ)),
-        IsDense T x k X ∧ Mono c X ∧ IsLevelMatrix T X
+      ∃ x ∈ FullProd T, ∃ k : ℕ, (∀ i, (x i).length < k) ∧
+        ∃ X : Fin d → Set (List ℕ), IsDense T x k X ∧ Mono c X ∧ IsLevelMatrix T X
 
 /-- Definition 2, `DS_d`: dense set. -/
 def DS (d : ℕ) : Prop :=
