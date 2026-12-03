@@ -3,3 +3,4 @@ import Theorems.HalpernLauchli.B
 import Theorems.HalpernLauchli.A
 import Theorems.HalpernLauchli.B
 import Theorems.HalpernLauchli.Equiv
+import Theorems.HalpernLauchli.Lemmas.Basic
