@@ -10,3 +10,4 @@ import Theorems.HalpernLauchli.Lemmas.DStoSS
 import Theorems.HalpernLauchli.Lemmas.BranchColour
 import Theorems.HalpernLauchli.Lemmas.Strong
 import Theorems.HalpernLauchli.Lemmas.Fusion
+import Theorems.HalpernLauchli.Lemmas.SDSucc
